@@ -1,10 +1,8 @@
 # qmsWrapper software item mapping
 softwareItems:
-  - id: 1
-    paths: ["src/core/**"]
-  - id: 2
+  - id: 5
+    paths: ["src/pump/**"]
+  - id: 6
     paths: ["src/ui/**"]
-  - id: 999999
-    paths: ["x/**"]
-tooling: 2
-# tooling item: UI
+tooling: 6
+# tooling item: User interface
